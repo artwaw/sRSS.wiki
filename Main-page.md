@@ -1,3 +1,0 @@
-This wiki stipulates broader info than available from Doxygen documentation however it is never intended to be a standalone doc. Please use together with Doxygen one.
-
-This is not a user manual
