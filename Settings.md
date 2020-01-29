@@ -12,3 +12,6 @@ In short: on Windows settings are stored in registry, on macOS in accociated .pl
 * envelopes - bool/integer; (should enveloped items be cached?)
 * downloads - string; default location where to place downloads
 * askdownload - bool/integer; (should ask about where to download each item?)
+* autocheck - bool/integer; (should automatically update channels?)
+* autointerval - integer; (autocheck interval [min])
+* honor - bool/integer; (should honor skip days and skip hours parameters if included in the channel?)
