@@ -6,4 +6,4 @@ This is not a user manual.
 
 Page list can be found on the right sidebar.
 
-Doygen documentation available at https://artwaw.github.io/sRSS/
+Doygen documentation available at [artwaw.github.io/sRSS/](https://artwaw.github.io/sRSS/)
