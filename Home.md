@@ -5,3 +5,5 @@ This wiki stipulates broader info than available from Doxygen documentation howe
 This is not a user manual.
 
 Page list can be found on the right sidebar.
+
+Doygen documentation available at 
